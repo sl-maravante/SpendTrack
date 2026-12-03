@@ -8,7 +8,7 @@ I built SpendTrack as an independent, AI-verified learning and portfolio project
 ## Live Working demo
 https://spendtrackdashboard.netlify.app
 
-## Features
+**Features**
 
 - Four summary cards that update when transactions change
 - Monthly income and expenses bar chart and spending-by-category donut chart
@@ -18,11 +18,11 @@ https://spendtrackdashboard.netlify.app
 - Six months of fictional sample transactions from June through November 2026
 - Responsive layout with CSS Grid, Flexbox, and media queries
 
-## Technology stack
+**Technology stack**
 
 React, JavaScript (ES modules and JSX), Vite, Recharts, plain CSS, `localStorage`, and ESLint.
 
-## Run locally
+**Run locally**
 
 Use Node.js 24 and npm. Install dependencies and start the development server from the directory containing `package.json`.
 
@@ -38,8 +38,7 @@ npm run lint
 npm run build
 npm run preview
 ```
-
-## Architecture and state
+**Architecture and state**
 
 | File or directory | Responsibility |
 | --- | --- |
@@ -55,7 +54,7 @@ npm run preview
 Amounts are stored as positive integer cents. The transaction type determines whether the amount counts toward income or expenses. Available balance is income minus expenses. Savings rate is that balance divided by income and is shown as unavailable when income is zero.
 
 
-## Accessibility
+**Accessibility**
 
 - A skip link and semantic landmarks support keyboard navigation.
 - Form fields have visible labels, and custom errors are linked to their fields.
@@ -64,13 +63,13 @@ Amounts are stored as positive integer cents. The transaction type determines wh
 - Focus indicators and control borders use colors checked for contrast.
 
 
-## Current limitations
+**Current limitations**
 
 - The dashboard uses simulated data in USD and manual transaction entry.
 - Transactions are stored per browser profile and site address. Clearing site data restores the sample dataset.
 - screen-reader checks are pending.
 
-## Future enhancements
+**Future enhancements**
 
 - Add transaction editing, budgeting, and savings goals.
 - Add CSV import and export and automated tests.
