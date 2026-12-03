@@ -1,0 +1,507 @@
+.container {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.4rem;
+  transform: translateY(-200%);
+  background: #fff;
+  color: var(--green);
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  min-height: 4.25rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  background: var(--green);
+  color: #fff;
+  font-size: 1rem;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.nav-link {
+  padding: 0.55rem 0.8rem;
+  border-radius: 0.5rem;
+  color: #12533e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  background: #d8eadf;
+}
+
+.dashboard {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.page-heading h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.page-heading p {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+}
+
+.storage-warning {
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e5ce96;
+  border-radius: 0.5rem;
+  background: #fff6df;
+  color: #634811;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+}
+
+.summary-card {
+  min-width: 0;
+  min-height: 8rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.summary-card dt {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.summary-card dd {
+  margin: 0.35rem 0 0;
+}
+
+.summary-card strong {
+  display: block;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.summary-card dd span {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.summary-card--featured {
+  border-color: #16583f;
+  background: #16583f;
+  color: #fff;
+}
+
+.summary-card--featured dt,
+.summary-card--featured dd span {
+  color: #e1f2e9;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.chart-card {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.chart-card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.chart-plot {
+  min-width: 0;
+  height: 15rem;
+}
+
+.chart-values {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.chart-values summary {
+  width: fit-content;
+  color: var(--green);
+  cursor: pointer;
+}
+
+.chart-values table {
+  width: 100%;
+  margin-top: 0.5rem;
+  border-collapse: collapse;
+}
+
+.chart-values caption {
+  margin-bottom: 0.35rem;
+  color: var(--muted);
+  text-align: left;
+}
+
+.chart-values th,
+.chart-values td {
+  padding: 0.35rem 0.15rem;
+  border-bottom: 1px solid var(--border);
+  text-align: right;
+}
+
+.chart-values th:first-child {
+  text-align: left;
+}
+
+.expense-chart-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.expense-chart-content .chart-plot {
+  flex: 1 1 9rem;
+}
+
+.expense-legend {
+  flex: 1 1 11.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+}
+
+.expense-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.25rem 0;
+}
+
+.expense-legend strong {
+  margin-left: auto;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.category-swatch {
+  flex: none;
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 0.2rem;
+}
+
+.chart-empty {
+  margin: 0;
+  color: var(--muted);
+}
+
+.transactions {
+  margin-top: 1.5rem;
+  scroll-margin-top: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.transactions-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.transactions-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.transactions-header p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.transaction-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.transaction-filters label,
+.form-field {
+  display: grid;
+  min-width: 0;
+  align-content: start;
+  gap: 0.25rem;
+}
+
+.transaction-filters label,
+.transaction-form label {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.transaction-filters select,
+.transaction-form input,
+.transaction-form select {
+  min-width: 0;
+  width: 100%;
+  min-height: 2.5rem;
+  padding: 0.4rem 0.55rem;
+  border: 1px solid var(--control-border);
+  border-radius: 0.4rem;
+  background: #fff;
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.transaction-entry {
+  padding: 0 1rem 1rem;
+}
+
+.transaction-entry summary {
+  width: fit-content;
+  padding: 0.55rem 0.8rem;
+  border-radius: 0.4rem;
+  background: #e7f3ec;
+  color: #12533e;
+  cursor: pointer;
+  font-weight: 600;
+  list-style-position: inside;
+}
+
+.transaction-entry summary:hover {
+  background: #d8eadf;
+}
+
+.transaction-form {
+  max-width: 36rem;
+  padding-top: 1rem;
+}
+
+.transaction-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.description-field {
+  grid-column: 1 / -1;
+}
+
+.form-help,
+.form-error {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.form-help {
+  color: var(--muted);
+}
+
+.form-intro {
+  margin-bottom: 0.75rem;
+}
+
+.transaction-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  color: var(--green);
+}
+
+.transaction-form-actions button {
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--green);
+  border-radius: 0.4rem;
+  background: var(--green);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.transaction-form-actions button:hover {
+  background: #12533e;
+}
+
+.form-error {
+  color: var(--error);
+}
+
+.transaction-form input[aria-invalid="true"] {
+  border-color: var(--error);
+}
+
+.table-scroll-hint {
+  display: none;
+  margin: 0;
+  padding: 0.35rem 1rem 0.7rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  border-radius: 0 0 0.75rem 0.75rem;
+}
+
+.table-scroll:focus-visible {
+  outline-offset: -3px;
+}
+
+.transactions-table {
+  width: 100%;
+  min-width: 40rem;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.transactions-table th,
+.transactions-table td {
+  padding: 0.7rem 1rem;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+.transactions-table thead {
+  background: #edf4ef;
+  color: var(--muted);
+}
+
+.transactions-table th {
+  font-weight: 600;
+}
+
+.transaction-date {
+  white-space: nowrap;
+}
+
+.transactions-table .amount {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.amount-income {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.delete-transaction {
+  min-height: 2.25rem;
+  padding: 0.25rem 0.55rem;
+  border: 1px solid var(--control-border);
+  border-radius: 0.4rem;
+  background: #fff;
+  color: var(--error);
+  cursor: pointer;
+}
+
+.delete-transaction:hover {
+  background: #fff1ef;
+}
+
+.transactions-empty {
+  margin: 0;
+  padding: 1.25rem 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+
+@media (max-width: 64rem) {
+  .chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 48rem) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 42rem) {
+  .table-scroll-hint {
+    display: block;
+  }
+}
+
+@media (max-width: 30rem) {
+  .transaction-fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 23rem) {
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
