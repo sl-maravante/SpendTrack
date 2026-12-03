@@ -4,6 +4,10 @@ SpendTrack is a personal finance dashboard built with React and JavaScript. It u
 
 I built SpendTrack as an independent, AI-verified learning and portfolio project while refreshing my React skills after a career break. My financial services experience shaped the focus on transparent calculations, readable transaction data, and accessible controls.
 
+
+## Live Working demo
+https://spendtrackdashboard.netlify.app
+
 ## Features
 
 - Four summary cards that update when transactions change
